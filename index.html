@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Симфония цветения</title>
+    <link rel="icon" href="./images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="strip">
+            <div class="ticker">
+                <p>Доставка по Вологде <span class="wide-time">с 7:00 до 00:00</span><span class="small-time">с 9:00 до 21:00</span></p>
+                <p>Цветы, в которых звучат чувства</p>
+                <p class="repeat" aria-hidden="true">Доставка по Вологде с 9:00 до 21:00</p>
+                <p class="repeat" aria-hidden="true">Цветы, в которых звучат чувства</p>
+            </div>
+        </div>
+
+        <div class="head">
+            <a href="#top"><img class="logo" src="./images/logo.png" alt="Симфония цветения"></a>
+            <nav class="menu" id="menu">
+                <ul>
+                    <li><a href="#collection">Сезонные композиции</a></li>
+                    <li><a href="#catalog">Каталог букетов</a></li>
+                    <li><a href="#choice">Подобрать букет</a></li>
+                    <li><a href="#events">События и мастер-классы</a></li>
+                    <li><a href="#delivery">Доставка и оплата</a></li>
+                    <li><a href="#story">О нас</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <button type="button" class="icon basket" id="basket" aria-label="Корзина">
+                <img src="./images/icon-f6cd60bca2c9c18f.png" alt="">
+                <span id="count" hidden>0</span>
+            </button>
+            <button type="button" class="icon burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu">
+                <img src="./images/icon-df67112c4be626fb.png" alt="">
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+        <div class="screen-1 container">
+            <div class="intro">
+                <h1 class="wide-title">Букеты, цветочные<br>композиции и мастер-классы<br>под Ваши <strong>чувства и поводы</strong></h1>
+                <h1 class="small-title">Букеты, цветочные композиции и<br>мастер-классы<br>под Ваши<br><strong>чувства и поводы</strong></h1>
+                <p>У каждого чувства есть своё звучание. Нежность, радость, благодарность или любовь - мы поможем найти отражение ваших чувств в цветах.</p>
+                <div class="actions">
+                    <a class="button" href="#collection">Смотреть коллекцию</a>
+                    <button class="link workshop" type="button" value="0">Записаться на мастер-класс</button>
+                </div>
+                <p class="slogan">Ваша история.<br class="phone-break"> Наша Симфония цветения</p>
+            </div>
+
+            <picture class="hero-art">
+                <source media="(max-width: 480px)" srcset="./images/hero-design-mobile.png">
+                <source media="(max-width: 768px)" srcset="./images/hero-design-tablet.png">
+                <img src="./images/hero-design-desktop.png" alt="Нежный букет в голубой упаковке с надписью по дуге">
+            </picture>
+        </div>
+
+        <div class="screen-2 container" id="collection">
+            <p class="label">Сезонные композиции</p>
+            <h2>Коллекция <em>«Провинция»</em></h2>
+            <p>Вдохновлённая природой Вологодчины.<br>В ней встречаются сезонные растения, луговые цветы и естественная красота простых форм.</p>
+            <div class="slider collection" tabindex="0">
+                <img src="./images/collection-2.png" alt="Родные просторы">
+                <img src="./images/collection-3.png" alt="Летнее вдохновение">
+                <img src="./images/collection-5.png" alt="Дыхание леса">
+                <img src="./images/collection-6.png" alt="Солнечный поцелуй">
+            </div>
+            <div class="actions spread">
+                <span>от 1 290 ₽</span>
+                <button class="link" id="province" type="button">Посмотреть подборку</button>
+            </div>
+        </div>
+
+        <div class="screen-3">
+            <div class="container formats">
+                <div>
+                    <p class="label">Три формата - один идеальный подарок</p>
+                    <h2>Красота<br><em>в вашем ритме</em></h2>
+                    <p>У каждого чувства своя громкость. Выберите ту, что подходит именно сегодня.</p>
+                </div>
+                <div>
+                    <h3><button type="button" class="format-link" value="Нота">Нота</button></h3>
+                    <span>до 1990 ₽</span>
+                    <p>Небольшой букет, чтобы поблагодарить или порадовать без повода.</p>
+                </div>
+                <div>
+                    <h3><button type="button" class="format-link" value="Гармония">Гармония</button></h3>
+                    <span>2000-4999 ₽</span>
+                    <p>Композиции для Дня рождения, встречи или тёплого поздравления.</p>
+                </div>
+                <div>
+                    <h3><button type="button" class="format-link" value="Симфония">Симфония</button></h3>
+                    <span>от 5000 ₽</span>
+                    <p>Выразительные букеты для особого случая или большого сюрприза.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="screen-4 container" id="choice">
+            <p class="label">Ваш личный цветочный камертон</p>
+            <h2>Не знаете,что выбрать? <em>Почувствуем.</em></h2>
+            <p>Ответьте на три простых вопроса - и мы покажем букеты, которые подойдут вашим чувствам, поводу и бюджету.</p>
+            <ol class="notes">
+                <li><span>01</span> Чувство</li>
+                <li><span>02</span> Повод</li>
+                <li><span>03</span> Бюджет</li>
+            </ol>
+            <button type="button" class="button" id="quiz">Подобрать букет</button>
+            <p class="hint">Для просмотра рекомендаций имя и телефон не нужны.</p>
+        </div>
+
+        <div class="screen-5 container" id="catalog">
+            <p class="label">Выберите свою мелодию</p>
+            <h2>Букеты, которые <span>говорят за Вас</span></h2>
+            <p>От маленького знака внимания до композиции для особенного момента.</p>
+            <div class="filters">
+                <button class="filter active" type="button" value="">Все букеты</button>
+                <button class="filter" type="button" value="Нота">Нота</button>
+                <button class="filter" type="button" value="Гармония">Гармония</button>
+                <button class="filter" type="button" value="Симфония">Симфония</button>
+                <button class="filter" type="button" value="Провинция">Коллекция Провинция</button>
+            </div>
+            <div id="products"></div>
+            <button class="link more" id="more" type="button">Показать ещё<img src="./images/icon-7c7fd6203979ab54.png" alt=""></button>
+        </div>
+
+        <div class="screen-6 container">
+            <p class="label">Оставьте заявку флористу</p>
+            <h2>Не нашли подходящий букет?</h2>
+            <p>Расскажите немного о себе и наши флористы соберут композицию специально для Вас.</p>
+            <button class="button" id="request" type="button">Оставить заявку</button>
+        </div>
+
+        <div class="screen-7 container" id="delivery">
+            <p class="label">Условия доставки</p>
+            <h2>Пусть цветы<br class="phone-break"> приедут вовремя</h2>
+            <p class="delivery-intro">Мы стремимся сделать оформление заказа простым и понятным. Выберите композицию, укажите адрес и удобную дату.</p>
+            <div class="delivery">
+                <div>
+                    <h3>
+                        <span class="icon">
+                            <img src="./images/icon-06f7445fa386f4aa.png" alt="">
+                        </span>
+                        Доставка по Вологде
+                    </h3>
+                    <p>Основной город доставки.</p>
+                    <p>Доступные интервалы зависят от выбранной даты.</p>
+                    <p>Фиксированная цена доставки - 299 ₽</p>
+                </div>
+                <div>
+                    <h3>
+                        <span class="icon">
+                            <img src="./images/icon-1db74a441aba0bdb.png" alt="">
+                        </span>
+                        Удобное время
+                    </h3>
+                    <p>09:00–12:00 · 12:00–15:00<br>15:00–18:00 · 18:00–21:00</p>
+                </div>
+                <div>
+                    <h3>
+                        <span class="icon">
+                            <img src="./images/icon-62e9b71b64223655.png" alt="">
+                        </span>
+                        Оплата при получении
+                    </h3>
+                    <p>Оплата на сайте не требуется.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="screen-8 container" id="events">
+            <p class="label">Создадим что-то особенное вместе</p>
+            <h2>События и<br class="phone-break"> мастер-классы</h2>
+            <p>Создавайте красоту своими руками</p>
+            <div class="slider events" id="workshops" tabindex="0"></div>
+            <p>Флористика — это особый язык, в котором можно выражать себя через цветы, формы и оттенки.<br>Мы хотим делиться этим искусством и создавать пространство для творчества, вдохновения и приятного общения.<br>На мастер-классах можно познакомиться с основами составления композиций, узнать о сочетании цветов и попробовать создать собственную композицию.</p>
+            <h3 class="invite">Мастер-класс - это прекрасный вариант для проведения Дня рождения, девичника, корпоратива!</h3>
+            <p>Оставьте заявку и мы проведем мастер-класс специально для Вас</p>
+            <button class="button workshop" type="button" value="3">Оставить заявку</button>
+            <div class="inline-booking" id="inline-booking"></div>
+        </div>
+
+        <div class="screen-9 container" id="story">
+            <p class="label">Наша история</p>
+            <h2>Всё прекрасное начинается с первой ноты</h2>
+            <div class="story-intro">
+                <p>История «Симфонии цветения» началась с простой и тёплой идеи: цветы - это не просто подарок. Это особый способ говорить о чувствах.</p>
+                <p>Мы верим, что один букет может сказать больше длинного признания.</p>
+                <p>Он может прозвучать как нежная мелодия, передать благодарность тёплым созвучием, поддержать в непростой момент тихим мотивом или разделить радость важного события праздничным аккордом.</p>
+                <p>Так появилось пространство по адресу ул. Южакова, 3 г. Вологды, где каждый букет становится маленьким произведением искусства.</p>
+            </div>
+
+            <div class="slider photos" tabindex="0">
+                <img src="./images/studio.png" alt="Цветочная студия">
+                <img src="./images/studio-2.png" alt="Интерьер студии">
+                <img src="./images/studio-3.png" alt="Витрина студии">
+            </div>
+
+            <p>Нам хотелось, чтобы люди выбирали цветы не только по оттенку или стоимости, но и по чувству, которое хотят передать.<br>Ведь у каждого настроения есть своё звучание, а у каждого важного момента — своя мелодия.<br>Так появилась «Симфония цветения».</p>
+        </div>
+
+        <div class="screen-10 container" id="contacts">
+            <p class="label">Наши контакты</p>
+            <h2>Давайте будем на связи</h2>
+            <p>Мы рады помочь с выбором букета, ответить на вопросы и обсудить создание авторской композиции.</p>
+            <ul class="contacts">
+                <li><span class="icon"><img src="./images/icon-e8941d5a5f95ed1b.png" alt=""></span>г. Вологда, ул. Южакова, 3</li>
+                <li><button class="icon call" type="button" aria-label="Позвонить"><img src="./images/icon-1c56bb20eec7de96.png" alt=""></button><a href="tel:+79217156098">+7 (921) 715-60-98</a></li>
+                <li><span class="icon"><img src="./images/icon-09ad08f0b9583f16.png" alt=""></span>9:00–21:00</li>
+                <li><button class="icon mail" type="button" aria-label="Написать"><img src="./images/icon-d63ed5c9ef0df6a3.png" alt=""></button><a href="mailto:simfoniya_sveteniya@gmail.com">simfoniya_sveteniya@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <div class="screen-11 container">
+            <p class="label">Мы готовы помочь</p>
+            <h2>Служба заботы о ваших заказах</h2>
+            <p>Возник вопрос по заказу, мастер-классу, подбору букета или работе сайта?</p>
+            <p class="support">
+                <button class="icon call" type="button" aria-label="Позвонить в службу заботы">
+                    <img src="./images/icon-de81dd35da301c45.png" alt="">
+                </button>
+                <a href="tel:+79217156098">+7 (921) 715-60-98</a>
+            </p>
+            <p>Звоните ежедневно с 9:00 до 22:00</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <button class="icon to-top" type="button" aria-label="В начало страницы"><img src="./images/favicon.png" alt=""></button>
+            <p>Симфония цветения - когда чувства складываются в прекрасную мелодию.</p>
+            <ul class="contacts">
+                <li><span class="icon"><img src="./images/icon-7d5c5fea7f3136db.png" alt=""></span>г. Вологда, ул. Южакова, 3</li>
+                <li><button class="icon call" type="button" aria-label="Позвонить"><img src="./images/icon-c5b808798e56672f.png" alt=""></button><a href="tel:+79217156098">+7 (921) 715-60-98</a></li>
+                <li><span class="icon"><img src="./images/icon-08fb73616e098a56.png" alt=""></span>9:00–21:00</li>
+                <li><button class="icon mail" type="button" aria-label="Написать"><img src="./images/icon-c96e9c3056c0e3fb.png" alt=""></button><a href="mailto:simfoniya_sveteniya@gmail.com">simfoniya_sveteniya@gmail.com</a></li>
+            </ul>
+            <small>© 2026 Симфония цветения. Все права защищены</small>
+        </div>
+    </footer>
+
+    <div class="overlay" id="overlay" hidden>
+        <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-label">
+            <div class="modal-head">
+                <div class="modal-caption">
+                    <p class="label" id="modal-label"></p>
+                    <img class="modal-bag" src="./images/icon-f6cd60bca2c9c18f.png" alt="">
+                </div>
+                <button class="icon" type="button" id="close" aria-label="Закрыть">
+                    <img src="./images/icon-6866e4b636ee63ae.png" alt="">
+                </button>
+            </div>
+
+            <form class="form panel" id="quiz-form" novalidate hidden>
+                <progress id="progress" max="3" value="1"></progress>
+                <p class="step" id="step"></p>
+                <h2 id="question"></h2>
+                <div id="options"></div>
+                <div class="actions">
+                    <button class="link" id="back" type="button">
+                        <img src="./images/icon-0741db3745e65170.png" alt="">Назад
+                    </button>
+                    <button class="button" id="next" type="submit">Далее</button>
+                </div>
+            </form>
+
+            <form class="form panel" id="request-form" novalidate hidden>
+                <h2>Расскажите, какой букет вы ищете</h2>
+                <label>Ваше имя*<input type="text" name="name" placeholder="Как к Вам обращаться?" required></label>
+                <label>Телефон*<input type="tel" name="phone" placeholder="Ваш номер телефона" required></label>
+                <p class="hint">Флорист позвонит, чтобы обсудить детали</p>
+                <label>К какой дате нужен букет?*<input type="date" name="date" required></label>
+                <label>Что учесть при сборке?<textarea name="comment" placeholder="Например: любимые цветы получателя, цвет упаковки"></textarea></label>
+                <label class="check"><input type="checkbox" name="consent" required>Я согласен(на) на обработку персональных данных</label>
+                <button class="button" type="submit">Оставить заявку</button>
+            </form>
+
+            <form class="form panel" id="event-form" novalidate hidden>
+                <h2 id="event-title"></h2>
+                <p id="event-text"></p>
+                <label>Ваше имя*<input type="text" name="name" placeholder="Как к Вам обращаться?" required></label>
+                <label>Телефон*<input type="tel" name="phone" placeholder="Ваш номер телефона" required></label>
+                <p class="hint">Позвоним, чтобы подтвердить запись</p>
+                <label>Дата и время мастер-класса*
+                    <select name="date" required>
+                        <option value="">Выберите дату и время</option>
+                        <option>13 декабря, 15:00</option>
+                    </select>
+                </label>
+                <label>Количество участников*
+                    <select name="people" required>
+                        <option value="">Сколько участников будет</option>
+                    </select>
+                </label>
+                <label class="check"><input type="checkbox" name="consent" required>Я согласен(на) на обработку персональных данных</label>
+                <button class="button" type="submit">Записаться</button>
+            </form>
+
+            <form class="form panel" id="personal-form" novalidate hidden>
+                <h2>Записаться на личный мастер-класс</h2>
+                <label>Ваше имя*<input type="text" name="name" placeholder="Как к Вам обращаться?" required></label>
+                <label>Телефон*<input type="tel" name="phone" placeholder="Ваш номер телефона" required></label>
+                <p class="hint">Позвоним, чтобы подтвердить запись</p>
+                <label>Дата мастер-класса*<input type="date" name="date" required></label>
+                <label>Сколько будет участников?*<input type="number" name="people" min="1" placeholder="Например: 4 подруги" required></label>
+                <label>Мастер-класс*
+                    <select name="workshop" id="personal-workshop" required>
+                        <option value="">Выберите мастер-класс</option>
+                        <option>Новогодний венок</option>
+                        <option>Цветочная репетиция</option>
+                        <option>Цветочный тимбилдинг</option>
+                    </select>
+                </label>
+                <label>Комментарий*<textarea name="comment" placeholder="Желаемое время, повод, пожелания, вопросы - всё, что важно нам знать" required></textarea></label>
+                <label class="check"><input type="checkbox" name="consent" required>Я согласен(на) на обработку персональных данных</label>
+                <button class="button" type="submit">Записаться</button>
+            </form>
+
+            <div class="panel" id="empty" hidden>
+                <p>В корзине пока тишина. Загляните в каталог - там ждут букеты на любой повод.</p>
+                <a class="button" href="#catalog">Открыть каталог</a>
+            </div>
+
+            <form class="form panel" id="order-form" novalidate hidden>
+                <div id="order-items"></div>
+                <p class="hint">Собираем букеты свежими под заказ. Если цветов определённого оттенка не окажется в наличии, флорист предложит замену и предупредит вас по телефону.</p>
+                <label>Ваше имя*<input type="text" name="name" placeholder="Как к Вам обращаться?" required></label>
+                <label>Телефон*<input type="tel" name="phone" placeholder="Ваш номер телефона" required></label>
+                <p class="hint">Позвоним, чтобы подтвердить заказ</p>
+                <label>Email<input type="email" name="email" placeholder="Ваш email"></label>
+                <p class="hint">Пришлём фото букета перед доставкой</p>
+                <label>К какой дате нужен букет?*<input type="date" name="date" required></label>
+                <label>К какому времени нужен букет?*
+                    <select name="time" required>
+                        <option value="">Выберите интервал</option>
+                        <option>09:00–12:00</option>
+                        <option>12:00–15:00</option>
+                        <option>15:00–18:00</option>
+                        <option>18:00–21:00</option>
+                    </select>
+                </label>
+                <label>Способ получения*
+                    <select name="method" id="method" required>
+                        <option value="delivery" selected>Доставка</option>
+                        <option value="pickup">Самовывоз</option>
+                    </select>
+                </label>
+                <label id="address">Адрес доставки*<input type="text" name="address" placeholder="Адрес для доставки букета" required></label>
+                <label>Комментарий<textarea name="comment" placeholder="Ваши пожелания к заказу, имя получателя"></textarea></label>
+                <label class="check"><input type="checkbox" name="consent" required>Я согласен(на) на обработку персональных данных</label>
+                <div class="totals">
+                    <p>Стоимость товаров <strong id="subtotal"></strong></p>
+                    <p>Стоимость доставки <strong id="fee">299 ₽</strong></p>
+                    <p>Итого к оплате: <strong id="total"></strong></p>
+                </div>
+                <button class="button" type="submit">Оформить заказ</button>
+            </form>
+
+            <article id="bouquet-detail" class="panel" hidden>
+                <div class="slider detail-photos" tabindex="0" aria-label="Фотографии букета"></div>
+                <h2 id="detail-title"></h2>
+                <div id="detail-description"></div>
+                <div class="detail-footer">
+                    <p id="detail-price"></p>
+                    <button class="detail-add" type="button" id="detail-add">Добавить в корзину <span aria-hidden="true">＋</span></button>
+                </div>
+            </article>
+
+            <article id="event-detail" class="panel" hidden>
+                <div class="slider event-photos" id="event-photos" tabindex="0" aria-label="Фотографии мастер-класса"></div>
+                <h2 id="event-detail-title"></h2>
+                <p id="event-detail-lead"></p>
+                <div id="event-description"></div>
+                <p id="event-detail-duration"></p>
+                <div id="event-detail-price"></div>
+                <p id="event-detail-date"></p>
+                <button class="button workshop" id="event-book" type="button">Записаться</button>
+            </article>
+
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
