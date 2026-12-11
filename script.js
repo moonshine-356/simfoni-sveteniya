@@ -216,15 +216,15 @@ function money(price) {
 
 function burgerImage() {
     if (width === 320) {
-        return "./images/icon-7e4a62847186e074.png";
+        return "./icon-7e4a62847186e074.png";
     }
 
-    return "./images/icon-df67112c4be626fb.png";
+    return "./icon-df67112c4be626fb.png";
 }
 
 function setMenu(open) {
     const menu = $("#menu").stop(true, true);
-    const image = open && width === 320 ? "./images/icon-6866e4b636ee63ae.png" : burgerImage();
+    const image = open && width === 320 ? "./icon-6866e4b636ee63ae.png" : burgerImage();
 
     $("#burger").attr("aria-expanded", open).find("img").attr("src", image);
 
@@ -262,12 +262,12 @@ function resizePage() {
     }
     $("#burger").attr("aria-expanded", menuOpen).find("img").attr("src", burgerImage());
 
-    let basketImage = "./images/icon-f6cd60bca2c9c18f.png";
+    let basketImage = "./icon-f6cd60bca2c9c18f.png";
 
     if (width === 320) {
-        basketImage = "./images/icon-30e6592b0d380171.png";
+        basketImage = "./icon-30e6592b0d380171.png";
     } else if (width === 768) {
-        basketImage = "./images/icon-7abb0ca610338139.png";
+        basketImage = "./icon-7abb0ca610338139.png";
     }
 
     $(".basket img").attr("src", basketImage);
@@ -300,7 +300,7 @@ function showProducts() {
 
         const card = $("<article>", { class: "card" }).appendTo(row);
 
-        $("<img>", { src: "./images/" + bouquet.image, alt: bouquet.name }).appendTo(card);
+        $("<img>", { src: "./" + bouquet.image, alt: bouquet.name }).appendTo(card);
         $("<span>", { class: "tag", text: bouquet.type }).appendTo(card);
 
         const info = $("<div>", { class: "info" }).appendTo(card);
@@ -333,7 +333,7 @@ function showWorkshops() {
 
         const cover = $("<button>", { class: "event-open", type: "button", value: index, "aria-label": event.title }).appendTo(card);
         $("<img>", {
-            src: "./images/workshop-" + (index + 1) + ".png",
+            src: "./workshop-" + (index + 1) + ".png",
             alt: ""
         }).appendTo(cover);
 
@@ -468,7 +468,7 @@ function showCart() {
         subtotal += bouquet.price * cart[id];
 
         $("<img>", {
-            src: "./images/" + bouquet.image,
+            src: "./" + bouquet.image,
             alt: bouquet.name
         }).appendTo(item);
 
@@ -508,7 +508,7 @@ function showCart() {
             "aria-label": "Удалить букет"
         }).appendTo(quantity);
 
-        $("<img>", { src: "./images/icon-trash.png", alt: "" }).appendTo(remove);
+        $("<img>", { src: "./icon-trash.png", alt: "" }).appendTo(remove);
     });
 
     $("#subtotal").text(money(subtotal));
@@ -531,7 +531,7 @@ inlineForm.find("#event-title").removeAttr("id").text(workshops[0].title);
 inlineForm.find("#event-text").removeAttr("id").text(workshops[0].text);
 $("<p>", { class: "label", text: "Записаться на мастер-класс" }).appendTo("#inline-booking");
 const inlineClose = $("<button>", { id: "inline-close", class: "icon", type: "button", "aria-label": "Закрыть форму" }).appendTo("#inline-booking");
-$("<img>", { src: "./images/icon-6866e4b636ee63ae.png", alt: "" }).appendTo(inlineClose);
+$("<img>", { src: "./icon-6866e4b636ee63ae.png", alt: "" }).appendTo(inlineClose);
 inlineForm.appendTo("#inline-booking");
 
 const now = new Date();
@@ -706,7 +706,7 @@ $("#products").on("click", ".bouquet-open", function () {
     const photos = bouquet.detailImages || [bouquet.image];
 
     photos.forEach(function (photo, index) {
-        $("<img>", { src: "./images/" + photo, alt: index === 0 ? bouquet.name : "" }).appendTo(images);
+        $("<img>", { src: "./" + photo, alt: index === 0 ? bouquet.name : "" }).appendTo(images);
     });
 
     $("#detail-title").text(bouquet.name);
@@ -755,7 +755,7 @@ $(document).on("click", ".event-open", function () {
 
     [1, 3, 2].forEach(function (number) {
         $("<img>", {
-            src: "./images/event-" + (index + 1) + "-" + number + ".png",
+            src: "./event-" + (index + 1) + "-" + number + ".png",
             alt: event.title + " — фото " + (photos.children().length + 1)
         }).appendTo(photos);
     });
